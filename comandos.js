@@ -31,3 +31,5 @@ console.log(valor1);
 //parte 2
 
 let numero1 = 0;
+let numero2 = 1;
+let valor = "hola";
